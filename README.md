@@ -1,2 +1,5 @@
-# pet-ct-scan-overview
-A detailed essay on the PET-CT scan procedure, written during my biomedical engineering studies. Explains the principles, methodology, and clinical applications of PET-CT imaging.
+# PET-CT Scan Essay
+
+This essay is a summary of publicly available information on PET-CT scans, compiled for educational and portfolio purposes. It is not original research or a published thesis.
+
+You can download the full essay here: [PET-CT-Essay.pdf](https://github.com/user-attachments/files/22189119/PET-CT-Essay.pdf)
